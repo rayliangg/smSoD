@@ -1,0 +1,17 @@
+# build outputs
+*.o
+*.d
+main
+main_gpu
+
+# run outputs
+*.log
+*.out
+*.csv
+__pycache__/
+plot_speed.py
+
+# editors
+.vscode/
+.idea/
+*.swp
